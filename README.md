@@ -14,7 +14,7 @@ Software synthesizer that can be run on Particle 3rd gen devices (Argon, Boron o
 [See planned milestones and features](docs/ps-01.pdf).
 
 
-## Running
+## Running  
 
 This synth is designed to run both on embedded device but also to be compiled on a desktop (helps with debugging).
 
